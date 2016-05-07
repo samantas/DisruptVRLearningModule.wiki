@@ -1,0 +1,10 @@
+# VR Learning Module Hack Milestones
+
+
+- Set up JDK, Android SDK, latest version of Unity and Android Build Support, Carnival SDK.
+- Learn Carnival SDK classes, etc.
+- Set up environment.
+- Determine flow of interactions.
+- Code the interaction. 
+- Debug.
+- Stay up all night.
