@@ -8,3 +8,10 @@
 - Code the interaction. 
 - Debug.
 - Stay up all night.
+
+# Hack Responsibilities
+### Sean
+- Piano demo
+
+### Sam
+- Drum demo
