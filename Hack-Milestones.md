@@ -12,6 +12,8 @@
 # Hack Responsibilities
 ### Sean
 - Piano demo
+- display notes in some way
+- interactivity 
 - Moving on...at 22:55.
 - Set up networking? 
 
