@@ -12,6 +12,10 @@
 # Hack Responsibilities
 ### Sean
 - Piano demo
+Moving on...at 22:55.
+- Set up networking? 
 
 ### Sam
 - Drum demo
+- Fix drumsticks
+
